@@ -662,4 +662,6 @@ frontend/
 
 ## 📄 Licença
 
-Projeto desenvolvido para fins acadêmicos/educacionais - IFSP 2025.2
+Projeto desenvolvido para fins acadêmicos/educacionais - IFSP 2025.2. **Status:** entrega completa (backend oficial + frontend extra), sem desenvolvimento ativo.
+
+Licenciado sob a [MIT License](LICENSE).
